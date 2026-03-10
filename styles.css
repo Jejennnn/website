@@ -1,0 +1,143 @@
+body{
+    margin: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+header img{
+    height:70px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    height: 60px;
+    position: fixed;
+    width: 100%;
+    background-color: blanchedalmond;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    
+}
+nav{
+    margin-top: 10px;
+}
+nav a{
+    text-decoration: none;
+    color:coral;
+    padding: 5px 15px;
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+}
+nav.hover{
+    color:white;
+}
+
+section.home{
+    height: 800px;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment: fixed;
+    background-image:url("bg.jpeg");
+    text-align:justify;
+    font-size: smaller;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:bisque;
+}
+section.project{
+    height: 800px;
+    text-align: center;
+    text-align: justify;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment: fixed;
+    background-image:url("project.jpg");
+}
+section.howto{
+    height: 1600px;
+    text-align: center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment: fixed;
+    background-image:url("hotwo.jpg");
+    text-align: justify;
+
+}
+section.profile{
+    height: 800px;
+    text-align:center;
+}
+.kotakBiotek{
+    width: 40%;
+    margin-left: 50px;
+    padding-top: 100px;
+    color:white;
+}
+.namaBiotek{
+    font-size: 50px;
+    color: white;
+}
+.deskBiotek{
+    color:white;
+    font-size: 20px;
+}
+section.project img{
+    height:300px;
+}
+.deskProject{
+    width: 60%;
+    margin: auto;
+    padding: 50px 20px;
+}
+section.howto{
+    height: 1800px;
+    padding-top: 100px;
+    background-attachment:fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: justify;
+}
+.howto img{
+    height:500px;
+}
+.deskHowto{
+    display:flex;
+    width:60%;
+    margin: auto;
+}
+.dokumentasi{
+    margin:20px;
+}
+.cardProfile{
+    background-color:burlywood;
+    padding:15px;
+    width:300px;
+    margin:auto;
+    text-align: center;
+    padding-top: 30px;
+
+
+}
+.profile{
+    background-attachment:fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url("kartu.jpg");
+}
+
+.imgProfile img{
+    width:100%;
+}
+.medsos{
+    left:0;
+    bottom:0;
+    width:100%;
+    text-align:center;
+    height:40px;
+    padding-top: 5px;
+}
+.medsos a{
+    text-decoration:none;
+    padding:10px 10px;
+    font-size: 24px;
+}
